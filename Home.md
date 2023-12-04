@@ -1,6 +1,6 @@
 # Raportterin rajapinnan konfigurointi
 
-Raportterin konfigurointiin vaaditaan käyttäjältä configure plugins-oikeus.
+Raportterin konfigurointiin vaaditaan käyttäjältä configure plugins-oikeus. Raportteri-liitännäisen konfigurointi tehdään Kohan työkalut-> liitännäiset-näkymästä klikkaamallaa Raportteri-pluginin Toiminnot-nappia ja valitsemalla "Määrittely".
 
 Raportterin asetuksiin muokataa YAML-muodossa API-käyttäjän asiakas-ID/borrowernumber ja Kohan raporttien ID-numerot, joita käyttäjä saa ajaa raportterin rajapinnan kautta:
 
