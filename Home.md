@@ -14,4 +14,4 @@ Raportterilla on mahdollista koostaa lainadataa suoraan tietokannasta. Tämä te
 
 `perl collect_report_data.pl /var/spool/koha/reportservice/ -p /etc/koha/report-service-config.yaml --json -v --confirm`
 
-Ajo koostaa JSON-muotoisen datapaketin, joka sisältää kaikki kannasta löytyvät aktiiviset niteet sekä niihin liittyvän sen hetkisen lainadatan. Datapaketti paketoidaan zip-tiedostoon, joka muodostetaan skriptiin parametroituun tiedostopolkuun ja lähetetään automaattisesti `report-service-config.yaml` tiedostoon määritettyyn osoitteeseen.
+Ajo koostaa JSON-muotoisen datapaketin, joka sisältää kaikki kannasta löytyvät aktiiviset niteet sekä niihin liittyvän sen hetkisen lainadatan. Datapaketti paketoidaan zip-tiedostoon, joka muodostetaan skriptiin parametroituun tiedostopolkuun ja lähetetään automaattisesti `report-service-config.yaml` tiedostoon määritettyyn osoitteeseen. LÄhetystapana käytetään SFTP:tä.
